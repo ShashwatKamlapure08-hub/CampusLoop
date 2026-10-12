@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notifications — CampusLoop</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/notifications.css" />
+</head>
+<body>
+  <header id="app-nav"></header>
+
+  <main class="app-main">
+    <div class="page-header">
+      <div>
+        <h1>Notifications</h1>
+        <p class="page-subtitle">Updates on your borrow requests and listings.</p>
+      </div>
+      <button type="button" id="mark-all-read-btn" class="btn btn-ghost notif-markall-btn">Mark all as read</button>
+    </div>
+
+    <div id="notif-banner" class="banner" role="alert"></div>
+
+    <div id="notif-loading" class="browse-state">Loading notifications…</div>
+    <div id="notif-empty" class="browse-state" style="display:none;">
+      You're all caught up — no notifications yet.
+    </div>
+
+    <div id="notif-list" class="notif-list"></div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/notifications.js"></script>
+</body>
+</html>
