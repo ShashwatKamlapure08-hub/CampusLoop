@@ -143,3 +143,6 @@ vite.config.ts.timestamp-*
 .vite/
 .env
 node_modules/
+*.pem
+*.class
+tempCodeRunnerFile.java
