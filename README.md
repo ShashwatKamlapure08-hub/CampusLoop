@@ -15,13 +15,18 @@ A peer-to-peer campus item lending platform. Students list things they own (calc
 - Item availability updates automatically (approved means unavailable, returned means available again)
 - Notifications for every step of the lifecycle, with read and unread states
 
-## Architecture
+## 📸 Project Screenshots
 
-```
-Browser --HTTPS--> nginx :443 --> Node/Express API :5550 --> MySQL :3306
-   ^
-   '-- static frontend (HTML/CSS/JS) from S3 website hosting or GitHub Pages
-```
+### CampusLoop Dashboard
+![Dashboard](campusloop-dashboard.png)
+
+### AWS IAM Configuration
+![AWS IAM](campusloop-iam.png)
+
+### AWS Billing & Cost Monitoring
+![AWS Billing](campusloop-aws-billing.png)
+
+## Architecture
 
 | Layer | Technology |
 |---|---|
